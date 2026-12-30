@@ -1,0 +1,14 @@
+.page-section {
+  padding-top: 45px;
+  max-width: 900px;
+}
+
+.page-section h1,
+.page-section h2 {
+  color: #183153;
+}
+
+.page-section p {
+  color: #555555;
+  line-height: 1.8;
+}

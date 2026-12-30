@@ -1,0 +1,27 @@
+<section class="container page-section">
+  <div class="intro">
+    <p class="small-heading">WELCOME TO CAMPUS STORE</p>
+    <h1>Find something you love.</h1>
+    <p>Browse our products and select any item to see its details.</p>
+  </div>
+
+  @if (loading) {
+    <p class="status-message">Loading products...</p>
+  } @else if (errorMessage) {
+    <p class="error-message">{{ errorMessage }}</p>
+  } @else {
+    <div class="product-grid">
+      @for (product of products; track product.id) {
+        <a class="product-card" [routerLink]="['/product', product.id]">
+          <div class="image-area">
+            <img [src]="product.image" [alt]="product.title">
+          </div>
+          <p class="category">{{ product.category }}</p>
+          <h2>{{ product.title }}</h2>
+          <p class="price">{{ product.price | currency:'USD' }}</p>
+          <span class="details-link">View details</span>
+        </a>
+      }
+    </div>
+  }
+</section>

@@ -1,0 +1,17 @@
+<section class="container page-section">
+  <p class="small-heading">CAMPUS ACTIVITIES</p>
+  <h1>All Events</h1>
+  <p class="page-description">Explore activities and programmes happening at our college.</p>
+
+  <div class="event-grid">
+    @for (event of events; track event.title) {
+      <article class="event-card">
+        <span class="event-label">{{ event.category }}</span>
+        <h2>{{ event.title }}</h2>
+        <p>{{ event.description }}</p>
+        <p><strong>Date:</strong> {{ event.date }}</p>
+        <p><strong>Venue:</strong> {{ event.venue }}</p>
+      </article>
+    }
+  </div>
+</section>

@@ -1,0 +1,23 @@
+<section class="container page-section">
+  <h1>Contact Us</h1>
+  <p class="page-description">Have a question? Send us a message.</p>
+
+  @if (submitted) {
+    <div class="success-message">
+      Thank you, {{ name }}. Your sample message has been received on this page.
+    </div>
+  }
+
+  <form class="contact-form" (ngSubmit)="submitForm()">
+    <label for="name">Your name</label>
+    <input id="name" name="name" type="text" [(ngModel)]="name" required>
+
+    <label for="email">Email address</label>
+    <input id="email" name="email" type="email" [(ngModel)]="email" required>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="5" [(ngModel)]="message" required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+</section>

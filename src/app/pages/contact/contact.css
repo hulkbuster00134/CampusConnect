@@ -1,0 +1,54 @@
+.page-section {
+  padding-top: 45px;
+  padding-bottom: 20px;
+  max-width: 850px;
+}
+
+.page-section h1 {
+  color: #183153;
+}
+
+.page-description {
+  color: #555555;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 550px;
+  margin-top: 25px;
+}
+
+.contact-form label {
+  font-weight: bold;
+  color: #333333;
+}
+
+.contact-form input,
+.contact-form textarea {
+  border: 1px solid #bbbbbb;
+  border-radius: 5px;
+  padding: 11px;
+  font: inherit;
+  margin-bottom: 10px;
+}
+
+.contact-form button {
+  width: fit-content;
+  background-color: #183153;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 11px 18px;
+  font: inherit;
+}
+
+.success-message {
+  background-color: #e5f5e9;
+  color: #205b32;
+  border: 1px solid #a8d5b3;
+  border-radius: 5px;
+  padding: 12px;
+  margin-top: 20px;
+}
